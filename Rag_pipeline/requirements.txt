@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+pypdf
+chromadb
+google-genai
+fastapi 
+uvicorn 
+pydantic
+unstructured
